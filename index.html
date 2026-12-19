@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لينك خطير لسلسبيل</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fdf2f5;font-family:sans-serif;text-align:center;padding:20px 12px 50px}
+.page{display:none;max-width:900px;margin:0 auto}
+.page.active{display:block}
+h1{font-size:24px;line-height:1.6;margin:15px 0}
+.cat{font-size:90px}
+.cat-img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 10px 25px rgba(0,0,0,.15)}
+.btns{display:flex;gap:15px;justify-content:center;margin-top:20px;align-items:center}
+button{border:0;cursor:pointer;border-radius:999px;font-weight:bold}
+#yes{background:#22c55e;color:#fff;padding:16px 45px;font-size:22px}
+#no{background:#ef4444;color:#fff;padding:10px 22px;font-size:15px}
+.gifts{display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.gift{background:#ff9ec6;padding:18px 10px;border-radius:16px;width:110px;cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.12)}
+.gift .emo{font-size:45px;display:block}
+.gift b{font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:start;margin-top:15px}
+.card{background:#fff;padding:7px 7px 28px;box-shadow:0 8px 20px rgba(0,0,0,.15);border-radius:4px;position:relative}
+.card img{width:100%;height:140px;object-fit:cover;display:block}
+.card span{position:absolute;bottom:7px;left:0;right:0;font-size:12px}
+.card:nth-child(1){transform:rotate(-4deg)} .card:nth-child(2){transform:rotate(2deg)} .card:nth-child(3){transform:rotate(4deg)}
+.card:nth-child(4){transform:rotate(3deg)} .card:nth-child(5){transform:rotate(-2deg)} .card:nth-child(6){transform:rotate(-3deg)}
+.card:nth-child(7){transform:rotate(-4deg)} .card:nth-child(8){transform:rotate(2deg)}
+.middle img{height:90px}
+.back{background:#ff6b9d;color:#fff;padding:12px 30px;font-size:17px;margin-top:20px}
+.tree{font-size:90px}
+.letter{background:#fff;padding:28px 22px;border-radius:20px;box-shadow:0 15px 30px rgba(0,0,0,.15);line-height:2;font-size:20px;text-align:center;max-width:500px;margin:20px auto}
+.music-btn{background:#ff6b9d;color:#fff;padding:14px 28px;font-size:18px;margin-top:15px}
+</style>
+</head>
+<body>
+
+<div id="p1" class="page active">
+<div class="cat">🐱</div>
+<h1>بعت لينك خطير للكراش بتاعتي...<br>عشان اسألها سؤال مهم</h1>
+<p style="color:#888">انا عارف انك هتقولي ايوه 😌</p>
+<h1 style="font-size:26px;margin-top:20px">تبقي حبيبتي يا سو؟ 💙</h1>
+<div class="btns">
+<button id="yes" onclick="show('p2')">ايوه 💙</button>
+<button id="no" onclick="noClick()">لأ</button>
+</div>
+<p id="noMsg" style="color:#ef4444;margin-top:12px;height:20px"></p>
+</div>
+
+<div id="p2" class="page">
+<img class="cat-img" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600">
+<h1>كنت عارف انك هتقولي ايوه 😍<br>عشان كده جبتلك 3 هدايا</h1>
+<p style="color:#888">دوسي على كل هدية</p>
+<div class="gifts">
+<div class="gift" onclick="show('p3')"><span class="emo">🎁</span><b>هدية 1<br>ذكرياتنا</b></div>
+<div class="gift" onclick="show('p4')"><span class="emo">🎁</span><b>هدية 2<br>اغنية كريسماس</b></div>
+<div class="gift" onclick="show('p5')"><span class="emo">🎁</span><b>هدية 3<br>جواب ليكي</b></div>
+</div>
+</div>
+
+<div id="p3" class="page">
+<h1>ذكرياتنا الجاية 💙</h1>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600"><span>اول خروجة</span></div>
+<div class="card middle"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600"><span>ورد ليكي</span></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=600"><span>الملاهي</span></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"><span>المصيف</span></div>
+<div class="card middle"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600"><span>قطتنا</span></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1454391304352-2bf4678b1a7a?w=600"><span>نرجع متأخر</span></div>
+</div>
+<p style="margin-top:15px;font-size:20px">ذكرياتنا المستقبلية ✨</p>
+<button class="back" onclick="show('p2')">رجوع</button>
+</div>
+
+<div id="p4" class="page">
+<h1>هدية 2 - اغنية الكريسماس 🎄</h1>
+<div class="tree">🎄</div>
+<div style="font-size:45px">🎁 🎁 🎁</div>
+<p style="font-size:20px;margin:10px 0">Merry Christmas يا سو 💙</p>
+<button class="music-btn" onclick="document.getElementById('m').play()">شغلي موسيقى الكريسماس 🎵</button>
+<br>
+<button class="back" onclick="show('p2')">رجوع</button>
+<audio id="m" src="https://www.bensound.com/bensound-music/bensound-christmas.mp3"></audio>
+</div>
+
+<div id="p5" class="page">
+<h1>جواب ليكي 💌</h1>
+<div class="letter">
+<div style="font-size:45px">💌</div>
+<b style="font-size:22px">إلى سلسبيل...</b><br><br>
+كل سنه وانتي طيبه ياسووو<br>
+انشاء الله تدخلي السنه الجديده وكلك فرح<br>
+وانا عن نفسي فرحان اني داخل السنه الجديده<br>
+ومعايا احلا وارق بنوته في الدنيا 💙✨
+</div>
+<button class="back" onclick="show('p2')">رجوع</button>
+</div>
+
+<script>
+let noSize=15, yesSize=22;
+function noClick(){
+document.getElementById('noMsg').textContent='لأ، مش دي الاجابة الصح... جربي تاني 😂';
+noSize=Math.max(8,noSize-2); yesSize+=4;
+document.getElementById('no').style.fontSize=noSize+'px';
+document.getElementBy
